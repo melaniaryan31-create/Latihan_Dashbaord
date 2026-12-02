@@ -1,4 +1,4 @@
-steramlit>=1.51
+steramlit
 pandas
 plotly
 openpyxl
