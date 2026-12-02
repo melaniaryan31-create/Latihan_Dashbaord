@@ -1,0 +1,4 @@
+streamlite>=1.51
+pandas
+plot.ly
+openpyxl
